@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mess Feedback System</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🍽 Mess Feedback Live Counter</h1>
+
+    <div class="card">
+        <button class="good" onclick="sendFeedback('good')">Good</button>
+        <button class="average" onclick="sendFeedback('average')">Average</button>
+        <button class="poor" onclick="sendFeedback('poor')">Poor</button>
+
+        <div class="stats">
+            <h3>Live Results</h3>
+            <p>Good: <span id="good">0</span></p>
+            <p>Average: <span id="average">0</span></p>
+            <p>Poor: <span id="poor">0</span></p>
+        </div>
+    </div>
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
